@@ -1,0 +1,13 @@
+allow_embedding: false
+correct_dependency_ids: {}
+dependencies: []
+name: Clone of custom sidebar
+native_deps: {head_html: ''}
+package_name: custom_sidebar
+renamed: true
+runtime_options: {client_version: '3', server_spec: null, server_version: python3-full, version: 2}
+services:
+- client_config: {}
+  server_config: {}
+  source: /runtime/services/tables.yml
+startup_form: Form1
